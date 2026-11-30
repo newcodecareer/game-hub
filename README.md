@@ -1,22 +1,22 @@
 # Game Hub
 
-这是一个游戏发现与浏览项目，用于展示游戏列表、详情及筛选信息。
+A simple game discovery and browsing project for viewing game lists, details, and filtering options.
 
-## 在线体验
+## Live Demo
 
 https://game-hub-eight-rho.vercel.app/
 
-## 项目说明
+## Features
 
-- 浏览游戏列表
-- 查看游戏相关信息
-- 支持筛选和搜索（如项目中已启用）
+- Browse a game list
+- View game information
+- Search and filter games
 
-## 图片说明
+## Image Availability
 
-由于当前外部 API 暂时不可用，部分游戏图片无法正常获取，页面中可能会显示占位图或空白。后续外部 API 恢复后会修复图片加载问题。
+Some game images may be unavailable because an external API is currently unavailable. A placeholder or blank area may appear. Image loading will be restored once the API is available again.
 
-## 本地运行
+## Run Locally
 
 ```bash
 npm install
